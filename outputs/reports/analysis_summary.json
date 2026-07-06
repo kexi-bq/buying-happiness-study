@@ -1,0 +1,38 @@
+{
+  "main_analysis_type": "strict_single_year",
+  "main_single_year": 2024,
+  "sample_country_count": 135,
+  "exploratory_latest_country_count": 153,
+  "pearson_log_gdp_happiness": {
+    "r": 0.7989696724750688,
+    "p": 3.6378440085834515e-31
+  },
+  "spearman_log_gdp_happiness": {
+    "r": 0.8161443179819365,
+    "p": 1.7662641919731877e-33
+  },
+  "exploratory_latest_pearson_log_gdp_happiness": {
+    "r": 0.8026815567616808,
+    "p": 1.0296305348167948e-35
+  },
+  "model_r_squared": {
+    "single_year_linear_gdp": 0.4991041898204822,
+    "single_year_log_gdp": 0.6383525375349185,
+    "latest_exploratory_log_gdp": 0.6442976815653555
+  },
+  "best_threshold_income": 5454.769679558864,
+  "best_threshold_log_income": 8.604245675480085,
+  "threshold_note": "Piecewise model does not improve meaningfully over the simple log model.",
+  "best_shape_model": "LOWESS",
+  "best_alt_model": "Model 7",
+  "country_residual_cards_count": 135,
+  "country_contrasts_count": 15,
+  "change_story_rows": 145,
+  "latest_vs_single_year_log_r2_delta": -0.005945144030437,
+  "dropped_from_single_year_count": 18,
+  "notes": [
+    "Main conclusions should now rely on the strict single-year cross-section.",
+    "latest_exploratory outputs are preserved with a latest_exploratory_ prefix.",
+    "2023 and 2022 are included as sensitivity checks for the single-year choice."
+  ]
+}

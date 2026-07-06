@@ -1,0 +1,47 @@
+{
+  "country_panel_rows": 1871,
+  "country_latest_rows": 153,
+  "country_single_year_rows": 135,
+  "year_min": 2011,
+  "year_max": 2024,
+  "global_max_coverage_year": 2014,
+  "global_max_coverage_countries": 145,
+  "single_year_main_year": 2024,
+  "single_year_main_year_countries": 135,
+  "recent_year_candidates_checked": [
+    {
+      "year": 2024,
+      "countries_available": 135
+    },
+    {
+      "year": 2023,
+      "countries_available": 133
+    },
+    {
+      "year": 2022,
+      "countries_available": 128
+    }
+  ],
+  "dropped_from_single_year_count": 18,
+  "matched_country_codes": 159,
+  "unmatched_whr_country_names": [
+    "Côte d’Ivoire",
+    "DR Congo",
+    "Macedonia",
+    "Republic of Korea",
+    "Republic of Moldova",
+    "Russian Federation",
+    "Somaliland Region",
+    "Swaziland",
+    "Türkiye",
+    "Viet Nam"
+  ],
+  "individual_level_microdata_detected": false,
+  "notes": [
+    "Main country-level panel uses World Happiness Report + World Bank + Our World in Data.",
+    "World Happiness easy-download file contains factor contributions, not raw Gallup micro-variables.",
+    "No automatic person-level microdata were used in this run.",
+    "country_single_year.csv is the strict same-year cross-section for the freshest recent year with the best coverage among 2024/2023/2022.",
+    "climate_temp_mean_1991_2020 is a climate proxy built as the 1991-2020 mean of country-level annual surface temperature from OWID/ERA5."
+  ]
+}

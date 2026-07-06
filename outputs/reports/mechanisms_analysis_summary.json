@@ -1,0 +1,7 @@
+{
+  "country_rows": 135,
+  "person_level_detected": false,
+  "top_country_proxy_factor": "Доход",
+  "full_proxy_model_r2": 0.7366006316170515,
+  "country_level_only_warning": true
+}

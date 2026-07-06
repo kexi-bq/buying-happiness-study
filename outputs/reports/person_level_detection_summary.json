@@ -1,0 +1,5 @@
+{
+  "person_level_detected": false,
+  "person_level_available_columns": [],
+  "note": "No person-level file was detected. Current mechanism layer therefore relies on country-level proxies."
+}

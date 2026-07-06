@@ -1,0 +1,17 @@
+.env
+__pycache__/
+venv/
+.venv/
+*.pyc
+*.pyo
+*.pyd
+
+data/raw/
+data/interim/
+outputs/cache/
+outputs/figures/
+outputs/reports/*.csv
+
+temp/
+.DS_Store
+Thumbs.db

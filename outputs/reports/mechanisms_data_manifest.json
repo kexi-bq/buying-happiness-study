@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-07-06",
+  "records": [
+    {
+      "dataset_id": "country_single_year_main",
+      "name": "Strict 2024 country-level cross-section",
+      "level": "country",
+      "status": "available",
+      "local_path": "processed\\country_single_year.csv",
+      "url": "local pipeline artifact",
+      "notes": "Main mechanism fallback layer uses this dataset if person-level microdata are unavailable."
+    },
+    {
+      "dataset_id": "wvs_wave7_csv",
+      "name": "World Values Survey Wave 7 CSV",
+      "level": "person",
+      "status": "manual_required",
+      "local_path": "raw\\wvs_wave7.csv",
+      "url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp",
+      "notes": "Download the official Wave 7 CSV and place it in data/raw/ as wvs_wave7.csv."
+    },
+    {
+      "dataset_id": "ess_microdata_csv",
+      "name": "European Social Survey CSV export",
+      "level": "person",
+      "status": "manual_required",
+      "local_path": "raw\\ess_microdata.csv",
+      "url": "https://www.europeansocialsurvey.org/data-portal",
+      "notes": "Export the needed ESS round to CSV and place it in data/raw/ as ess_microdata.csv."
+    },
+    {
+      "dataset_id": "oecd_better_life_csv",
+      "name": "OECD Better Life / Well-being export",
+      "level": "country",
+      "status": "manual_required",
+      "local_path": "raw\\oecd_better_life.csv",
+      "url": "https://www.oecd.org/en/data/tools/well-being-data-monitor/better-life-index.html",
+      "notes": "Export the relevant OECD table to CSV and place it in data/raw/ as oecd_better_life.csv."
+    }
+  ]
+}
